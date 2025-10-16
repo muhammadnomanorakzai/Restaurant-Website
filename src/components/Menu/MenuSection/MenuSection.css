@@ -1,14 +1,17 @@
 .menu-section {
-  margin-left: 280px;
-  margin-top: 30px;
+  margin-left: 0;
+  margin-top: 0;
+  padding: 0 1rem;
 }
 
 .menu-item-btn {
-  margin-top: 40px;
+  margin-top: 2rem;
+  padding: 0 1rem;
 }
 
 .menu-card {
-  margin-top: 50px;
+  margin-top: 3rem;
+  padding: 0 1rem;
 }
 
 /* Menu Section Animations */
@@ -42,6 +45,56 @@
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* Responsive Design */
+@media (min-width: 640px) {
+  .menu-section {
+    padding: 0 1.5rem;
+  }
+
+  .menu-item-btn {
+    margin-top: 2.5rem;
+    padding: 0 1.5rem;
+  }
+
+  .menu-card {
+    margin-top: 3.5rem;
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .menu-section {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 42rem;
+    padding: 0;
+  }
+
+  .menu-item-btn {
+    margin-top: 3rem;
+    padding: 0;
+  }
+
+  .menu-card {
+    margin-top: 4rem;
+    padding: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-section {
+    max-width: 48rem;
+  }
+
+  .menu-item-btn {
+    margin-top: 3rem;
+  }
+
+  .menu-card {
+    margin-top: 4rem;
+  }
+}
+
 /* Loading animation for category change */
 @keyframes categoryChange {
   0% {
@@ -64,26 +117,4 @@
   100% {
     transform: translateY(0px);
   }
-  50% {
-    transform: translateY(-20px);
-  }
-}
-
-.floating {
-  animation: float 6s ease-in-out infinite;
-}
-
-/* Pulse animation for popular tags */
-@keyframes pulse-glow {
-  0%,
-  100% {
-    box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(245, 158, 11, 0.8);
-  }
-}
-
-.pulse-glow {
-  animation: pulse-glow 2s ease-in-out infinite;
 }

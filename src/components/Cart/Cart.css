@@ -1,3 +1,21 @@
 .cart-width {
   margin-top: 20px;
 }
+
+/* Mobile Responsive Fixes */
+@media (max-width: 768px) {
+  .cart-width {
+    margin-top: 15px;
+  }
+}
+
+/* Text overflow prevention */
+.cart-item-content {
+  min-width: 0; /* Essential for text truncation */
+}
+
+/* Ensure proper text wrapping */
+.cart-item-title {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
