@@ -1,0 +1,89 @@
+.menu-section {
+  margin-left: 280px;
+  margin-top: 30px;
+}
+
+.menu-item-btn {
+  margin-top: 40px;
+}
+
+.menu-card {
+  margin-top: 50px;
+}
+
+/* Menu Section Animations */
+.transform-style-3d {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+.menu-card > div {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Sticky scroll effect enhancement */
+.menu-card > div {
+  transition: transform 0.3s ease;
+}
+
+/* Performance optimizations */
+.menu-card img {
+  transform: translateZ(0);
+}
+
+/* Hover effects */
+.menu-card > div:hover {
+  z-index: 10;
+}
+
+/* Smooth transitions */
+.menu-item-btn button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Loading animation for category change */
+@keyframes categoryChange {
+  0% {
+    opacity: 0;
+    transform: translateY(50px) rotateX(-45deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+.category-change {
+  animation: categoryChange 0.6s ease-out;
+}
+
+/* Floating animation for continuous elements */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse animation for popular tags */
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.8);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

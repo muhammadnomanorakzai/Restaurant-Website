@@ -1,0 +1,116 @@
+.table-space {
+  margin-top: 40px;
+}
+
+/* Book Table Animations */
+.transform-style-3d {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* Form input animations */
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  transform: translateZ(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Success message animation */
+.booking-success {
+  animation: bookingSuccess 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes bookingSuccess {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotateY(180deg);
+  }
+  50% {
+    transform: scale(1.1) rotateY(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotateY(0deg);
+  }
+}
+
+/* Floating animation for sidebar elements */
+@keyframes sidebarFloat {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-5px) rotate(1deg);
+  }
+  66% {
+    transform: translateY(-3px) rotate(-1deg);
+  }
+}
+
+.sidebar-float {
+  animation: sidebarFloat 6s ease-in-out infinite;
+}
+
+/* Button shine effect */
+@keyframes buttonShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.button-shine {
+  background: linear-gradient(90deg, #f97316, #fb923c, #fdba74, #f97316);
+  background-size: 200% auto;
+  animation: buttonShine 3s linear infinite;
+}
+
+/* Select dropdown styling */
+.booking-form select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 1rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+}
+
+/* Input icon animations */
+.input-icon {
+  transition: all 0.3s ease;
+}
+
+.booking-form input:focus + .input-icon,
+.booking-form select:focus + .input-icon {
+  transform: scale(1.2) translateY(-2px);
+  color: #f97316;
+}
+
+/* Feature card hover enhancement */
+.feature-card:hover {
+  transform: translateY(-5px) translateZ(10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Performance optimizations */
+.booking-form * {
+  will-change: transform;
+}
+
+/* Loading state for form submission */
+.form-loading {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Date input custom styling */
+.booking-form input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.5);
+  cursor: pointer;
+}
+
+.booking-form input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  filter: invert(0.3);
+}
